@@ -19,6 +19,8 @@ Actualmente estoy abierto a oportunidades **Junior / Trainee** en desarrollo o a
 
 * **MeVe:** E-commerce full-stack con flujo de checkout, integración de pagos, paneles para Vendedores y moderación para SuperAdmin.
 * **Food Store:** Aplicación full-stack de gestión de productos, categorías y usuarios con frontend en React/TypeScript y backend en Python.
+* **EcoShop:** Plataforma de e-commerce enfocada en productos sustentables.
+* **Flight On Time:** Aplicación de seguimiento y/o predicción de puntualidad de vuelos.
 * **SGCA (Sistema de Gestión de Certificados Académicos):** Proyecto de ingeniería de requerimientos, arquitectura y documentación técnica.
 
 ---
