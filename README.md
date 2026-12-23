@@ -1,34 +1,35 @@
 # Hola, soy Tiziano Caamaño
 
-Desarrollador **Full-Stack** y estudiante de la **Licenciatura en Ciberdefensa**, con base en Pinamar, Argentina. Mi enfoque es el de construir aplicaciones web escalables, seguras y bien testeadas, integrando buenas prácticas de desarrollo, **QA** y ciberseguridad desde el diseño.
+Vivo en Pinamar, Argentina. Soy desarrollador **Full-Stack** (con un poco de predilección por el **Frontend**, aunque disfruto armar todo de punta a punta) y estudio la **Licenciatura en Ciberdefensa** de la UNDEF.
 
-Actualmente estoy abierto a oportunidades **Junior / Trainee** en desarrollo o análisis de sistemas, y a proyectos **freelance** (sistemas de gestión, e-commerce y automatización).
+Me gusta que las cosas que hago no solo funcionen, sino que estén prolijas, pensadas para el usuario y sin errores evidentes. Hoy estoy buscando mi primera oportunidad formal como **Jr / Trainee** y también tomo proyectos freelance (sistemas de gestión, e-commerce o automatizaciones).
 
 ---
 
-### Stack Tecnológico
+### Con qué trabajo
 
 * **Frontend:** React, TypeScript, JavaScript, Vite, HTML5, CSS3
 * **Backend:** Python (FastAPI), Java (Spring Boot), Node.js, PHP (Laravel)
-* **Bases de Datos:** PostgreSQL, MySQL, MongoDB
-* **QA, Seguridad & Herramientas:** Git, GitHub Actions, Postman, Jira, Testing Manual/E2E, Cloudinary, Notion
+* **Bases de datos:** PostgreSQL, MySQL, MongoDB
+* **Herramientas y QA:** Git, GitHub Actions, Postman, Jira, Testing Manual/E2E, Cloudinary, Notion
 
 ---
 
-### Proyectos Destacados
+### Algunas cosas que armé
 
-* **MeVe:** E-commerce full-stack con flujo de checkout, integración de pagos, paneles para Vendedores y moderación para SuperAdmin.
-* **Food Store:** Aplicación full-stack de gestión de productos, categorías y usuarios con frontend en React/TypeScript y backend en Python.
-* **EcoShop:** Plataforma de e-commerce enfocada en productos sustentables.
-* **Flight On Time:** Aplicación de seguimiento y/o predicción de puntualidad de vuelos.
-* **SGCA (Sistema de Gestión de Certificados Académicos):** Proyecto de ingeniería de requerimientos, arquitectura y documentación técnica.
+* **MeVe:** E-commerce O2O que llevamos a producción en equipo. Me encargué del frontend en React/TypeScript, el flujo de checkout y los paneles de Vendedor y SuperAdmin.
+* **Food Store:** App full-stack para gestionar productos, categorías y usuarios (React + TypeScript adelante, Python atrás).
+* **EcoShop:** Plataforma de e-commerce pensada para productos sustentables.
+* **Flight On Time:** Proyecto enfocado en el seguimiento y predicción de puntualidad de vuelos.
+* **SGCA:** Sistema de Gestión de Certificados Académicos, donde trabajé en la ingeniería de requerimientos, arquitectura y documentación.
 
 ---
 
 ### Contacto
 
-* **LinkedIn:** www.linkedin.com/in/tiziano-caamaño
+* **LinkedIn:** https://www.linkedin.com/in/tiziano-caamaño
 * **Email:** tizianocaamano@gmail.com
+
 
 
 <!--
